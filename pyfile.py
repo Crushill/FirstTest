@@ -1,2 +1,4 @@
-for i in range(0, 1):
+a=10
+for i in range(0, a):
   print(i)
+
